@@ -99,7 +99,7 @@ def fetch_and_update(start_date, end_date):
         results.append((date, campaign_id, spend, conversions, cpa))
 
     upsert_daily_stats(results)
-    print(f"Обновлено {len(results)} записів")
+    print(f"Обновлено {len(results)} записей")
 
 def schedule_updates(start_date, end_date):
     scheduler = BackgroundScheduler()
@@ -107,7 +107,7 @@ def schedule_updates(start_date, end_date):
                       args=[start_date, end_date],
                       max_instances=1)
     scheduler.start()
-    print("Планувальник запущено. Оновлення кожну годину.")
+    print("Планировщик запущено. Обновление каждий час.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
