@@ -107,7 +107,7 @@ def schedule_updates(start_date, end_date):
                       args=[start_date, end_date],
                       max_instances=1)
     scheduler.start()
-    print("Планировщик запущено. Обновление каждий час.")
+    print("Планировщик запущен. Обновление каждий час.")
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
